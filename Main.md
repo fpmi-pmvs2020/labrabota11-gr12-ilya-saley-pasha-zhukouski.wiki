@@ -8,7 +8,7 @@ Application file diagram: https://github.com/fpmi-pmvs2020/labrabota11-gr12-ilya
 
 Additional specification: https://github.com/fpmi-pmvs2020/labrabota11-gr12-ilya-saley-pasha-zhukouski/wiki/Additional-specification.
 
-Database schema: .
+Database schema: https://github.com/fpmi-pmvs2020/labrabota11-gr12-ilya-saley-pasha-zhukouski/wiki/Database-schema.
 
 Project presentation: https://github.com/fpmi-pmvs2020/labrabota11-gr12-ilya-saley-pasha-zhukouski/blob/master/application.pptx.
 
