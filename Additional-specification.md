@@ -1,1 +1,1 @@
-The application checks the accuracy of the entered data when registering a new user. Login must contain @, password must be at least 8 characters.
+## The application checks the accuracy of the entered data when registering a new user. Login must contain @, password must be at least 8 characters.
