@@ -10,5 +10,5 @@ Additional specification: .
 
 Database schema: .
 
-Project presentation: .
+Project presentation: https://github.com/fpmi-pmvs2020/labrabota11-gr12-ilya-saley-pasha-zhukouski/blob/master/application.pptx.
 
