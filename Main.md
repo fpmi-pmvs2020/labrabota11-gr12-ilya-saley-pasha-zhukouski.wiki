@@ -6,7 +6,7 @@ Functional requirements: https://github.com/fpmi-pmvs2020/labrabota11-gr12-ilya-
 
 Application file diagram: https://github.com/fpmi-pmvs2020/labrabota11-gr12-ilya-saley-pasha-zhukouski/wiki/Application-file-diagram.
 
-Additional specification: .
+Additional specification: https://github.com/fpmi-pmvs2020/labrabota11-gr12-ilya-saley-pasha-zhukouski/wiki/Additional-specification.
 
 Database schema: .
 
