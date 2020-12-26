@@ -1,1 +1,1 @@
-Basic functional requirements: registration of users, statistics for each of them, stable operation of the application with localization and any orientation.
+## Basic functional requirements: registration of users, statistics for each of them, stable operation of the application with localization and any orientation.
